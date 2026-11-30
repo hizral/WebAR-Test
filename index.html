@@ -121,7 +121,7 @@
     </div>
   </div>
 
-  <script src="Build/Build.loader.js"></script>
+  <script src="Build/WEBARBuild.loader.js"></script>
   <script type="module">
     import { Controller } from "https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image.prod.js";
 
@@ -136,9 +136,9 @@
     }
 
     createUnityInstance(document.querySelector("#unity-canvas"), {
-      dataUrl: "Build/Build.data.unityweb",
-      frameworkUrl: "Build/Build.framework.js.unityweb",
-      codeUrl: "Build/Build.wasm.unityweb",
+      dataUrl: "Build/WEBARBuild.data.unityweb",
+      frameworkUrl: "Build/WEBARBuild.framework.js.unityweb",
+      codeUrl: "Build/WEBARBuild.wasm.unityweb",
       streamingAssetsUrl: "StreamingAssets",
       companyName: "DreamEDGE",
       productName: "WebAR",
